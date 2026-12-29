@@ -2425,7 +2425,7 @@
 <string name="about_android_version">Android Version</string>
 <string name="about_api_level">API Level</string>
 <string name="about_app_information">App Information</string>
-<string name="about_app_name">Columba</string>
+<string name="about_app_name">Mirsal</string>
 <string name="about_attr_compose">Jetpack Compose</string>
 <string name="about_attr_lxmf">LXMF by Mark Qvist</string>
 <string name="about_attr_material">Material Design 3</string>
@@ -2437,6 +2437,10 @@
 <string name="about_built_with">Built With</string>
 <string name="about_copy_system_info">Copy System Info</string>
 <string name="about_copyright">© 2025–%1$s Columba Contributors</string>
+<string name="about_made_by_title">Arabic Edition</string>
+<string name="about_made_by">Made by Eslam Elbarbary</string>
+<string name="about_made_by_facebook">Facebook — dr.barbary2</string>
+<string name="about_made_by_telegram">Telegram — apkok2026</string>
 <string name="about_device_information">Device Information</string>
 <string name="about_device_model">Device Model</string>
 <string name="about_git_commit">Git Commit</string>
