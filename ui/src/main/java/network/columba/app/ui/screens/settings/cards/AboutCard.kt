@@ -149,6 +149,28 @@ fun AboutCard(
 
             HorizontalDivider()
 
+            // Arabic edition credit (Mirsal build). The upstream attribution
+            // below is kept intact and stays visible.
+            InfoSection(title = stringResource(R.string.about_made_by_title)) {
+                Text(
+                    text = stringResource(R.string.about_made_by),
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontWeight = FontWeight.Medium,
+                )
+                LinkButton(
+                    label = stringResource(R.string.about_made_by_facebook),
+                    url = "https://www.facebook.com/dr.barbary2",
+                    context = context,
+                )
+                LinkButton(
+                    label = stringResource(R.string.about_made_by_telegram),
+                    url = "https://t.me/apkok2026",
+                    context = context,
+                )
+            }
+
+            HorizontalDivider()
+
             // Legal
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
