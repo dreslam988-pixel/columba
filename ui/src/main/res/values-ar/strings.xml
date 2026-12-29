@@ -2555,7 +2555,8 @@
     <string name="preset_desc_be_duffel">إعداد دوفل</string>
     <string name="preset_desc_ch_bern">إعداد برن</string>
     <string name="preset_desc_de_darmstadt">إعداد دارمشتات</string>
-    <string name="preset_desc_de_ruhrgebiet">إعداد منطقة الرور (869.4625 ميجاهرتز، إرسال افتراضي للمنطقة، وقت بث LT 10%)</string>
+    <!-- l10n-allow: keeps the MHz and % figures of the English string -->
+    <string name="preset_desc_de_ruhrgebiet">إعداد منطقة الرور (869.4625 ميجاهرتز، إرسال افتراضي للمنطقة، وقت بث LT 10 بالمئة)</string>
     <string name="preset_desc_de_wiesbaden">إعداد فيسبادن</string>
     <string name="preset_desc_es_default">نطاق أوروبا 869 ميجاهرتز</string>
     <string name="preset_desc_es_madrid">إعداد مدريد</string>
@@ -2745,4 +2746,445 @@
     <string name="offline_map_location_title">موقع الخرائط بلا اتصال</string>
     <string name="offline_map_no_results">لا توجد نتائج</string>
     <string name="update_network_error">خطأ في الشبكة</string>
+    <plurals name="time_minutes_ago">
+        <item quantity="zero">قبل %1$d دقيقة</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %1$d دقائق</item>
+        <item quantity="many">قبل %1$d دقيقة</item>
+        <item quantity="other">قبل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="time_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="time_weeks_ago">
+        <item quantity="zero">قبل %1$d أسبوع</item>
+        <item quantity="one">قبل أسبوع</item>
+        <item quantity="two">قبل أسبوعين</item>
+        <item quantity="few">قبل %1$d أسابيع</item>
+        <item quantity="many">قبل %1$d أسبوعًا</item>
+        <item quantity="other">قبل %1$d أسبوع</item>
+    </plurals>
+    <plurals name="transfer_receiving_directly">
+        <item quantity="zero">استلام رسائل مباشرة</item>
+        <item quantity="one">استلام رسالة مباشرة</item>
+        <item quantity="two">استلام رسالتين مباشرة</item>
+        <item quantity="few">استلام %1$d رسائل مباشرة</item>
+        <item quantity="many">استلام %1$d رسالة مباشرة</item>
+        <item quantity="other">استلام %1$d رسالة مباشرة</item>
+    </plurals>
+    <plurals name="peer_card_path_history">
+        <item quantity="zero">المسار الحالي %1$s؛ شوهد أيضًا عبر %2$d نوع واجهة آخر خلال 30 يومًا</item>
+        <item quantity="one">المسار الحالي %1$s؛ شوهد أيضًا عبر نوع واجهة آخر خلال 30 يومًا</item>
+        <item quantity="two">المسار الحالي %1$s؛ شوهد أيضًا عبر نوعَي واجهة آخرين خلال 30 يومًا</item>
+        <item quantity="few">المسار الحالي %1$s؛ شوهد أيضًا عبر %2$d أنواع واجهات أخرى خلال 30 يومًا</item>
+        <item quantity="many">المسار الحالي %1$s؛ شوهد أيضًا عبر %2$d نوع واجهة آخر خلال 30 يومًا</item>
+        <item quantity="other">المسار الحالي %1$s؛ شوهد أيضًا عبر %2$d نوع واجهة آخر خلال 30 يومًا</item>
+    </plurals>
+    <plurals name="propagation_candidate_hops">
+        <item quantity="zero">%1$s · %2$d قفزة</item>
+        <item quantity="one">%1$s · قفزة واحدة</item>
+        <item quantity="two">%1$s · قفزتان</item>
+        <item quantity="few">%1$s · %2$d قفزات</item>
+        <item quantity="many">%1$s · %2$d قفزة</item>
+        <item quantity="other">%1$s · %2$d قفزة</item>
+    </plurals>
+    <plurals name="sharing_status_count">
+        <item quantity="zero">المشاركة مع %1$d شخص</item>
+        <item quantity="one">المشاركة مع شخص واحد</item>
+        <item quantity="two">المشاركة مع شخصين</item>
+        <item quantity="few">المشاركة مع %1$d أشخاص</item>
+        <item quantity="many">المشاركة مع %1$d شخصًا</item>
+        <item quantity="other">المشاركة مع %1$d شخص</item>
+    </plurals>
+    <plurals name="notif_hops">
+        <item quantity="zero">%d قفزة</item>
+        <item quantity="one">قفزة واحدة</item>
+        <item quantity="two">قفزتان</item>
+        <item quantity="few">%d قفزات</item>
+        <item quantity="many">%d قفزة</item>
+        <item quantity="other">%d قفزة</item>
+    </plurals>
+    <plurals name="thread_unread_count">
+        <item quantity="zero">%1$d غير مقروءة</item>
+        <item quantity="one">واحدة غير مقروءة</item>
+        <item quantity="two">اثنتان غير مقروءتين</item>
+        <item quantity="few">%1$d غير مقروءة</item>
+        <item quantity="many">%1$d غير مقروءة</item>
+        <item quantity="other">%1$d غير مقروءة</item>
+    </plurals>
+    <plurals name="images_all_failed_to_compress">
+        <item quantity="zero">فشل ضغط كل الصور (%1$d)</item>
+        <item quantity="one">فشل ضغط الصورة الواحدة</item>
+        <item quantity="two">فشل ضغط الصورتين</item>
+        <item quantity="few">فشل ضغط %1$d صور</item>
+        <item quantity="many">فشل ضغط %1$d صورة</item>
+        <item quantity="other">فشل ضغط %1$d صورة</item>
+    </plurals>
+    <plurals name="thread_card_thread_count">
+        <item quantity="zero">%1$d موضوع</item>
+        <item quantity="one">موضوع واحد</item>
+        <item quantity="two">موضوعان</item>
+        <item quantity="few">%1$d مواضيع</item>
+        <item quantity="many">%1$d موضوعًا</item>
+        <item quantity="other">%1$d موضوع</item>
+    </plurals>
+    <plurals name="transfer_direct_also_active">
+        <item quantity="zero">نقل مباشر واحد نشط أيضًا</item>
+        <item quantity="one">نقل مباشر واحد نشط أيضًا</item>
+        <item quantity="two">نقلان مباشران نشطان أيضًا</item>
+        <item quantity="few">%1$d عمليات نقل مباشر نشطة أيضًا</item>
+        <item quantity="many">%1$d نقلًا مباشرًا نشطًا أيضًا</item>
+        <item quantity="other">%1$d نقل مباشر نشط أيضًا</item>
+    </plurals>
+    <plurals name="image_quality_send_images">
+        <item quantity="zero">إرسال %d صور</item>
+        <item quantity="one">إرسال صورة واحدة</item>
+        <item quantity="two">إرسال صورتين</item>
+        <item quantity="few">إرسال %d صور</item>
+        <item quantity="many">إرسال %d صورة</item>
+        <item quantity="other">إرسال %d صورة</item>
+    </plurals>
+    <plurals name="thread_archive_snackbar_batch">
+        <item quantity="zero">نُقل %1$d موضوع إلى المؤرشفة</item>
+        <item quantity="one">نُقل موضوع واحد إلى المؤرشفة</item>
+        <item quantity="two">نُقل موضوعان إلى المؤرشفة</item>
+        <item quantity="few">نُقلت %1$d مواضيع إلى المؤرشفة</item>
+        <item quantity="many">نُقل %1$d موضوعًا إلى المؤرشفة</item>
+        <item quantity="other">نُقل %1$d موضوع إلى المؤرشفة</item>
+    </plurals>
+    <plurals name="thread_card_archived_count">
+        <item quantity="zero">%1$d مؤرشف</item>
+        <item quantity="one">واحد مؤرشف</item>
+        <item quantity="two">اثنان مؤرشفان</item>
+        <item quantity="few">%1$d مؤرشفة</item>
+        <item quantity="many">%1$d مؤرشفًا</item>
+        <item quantity="other">%1$d مؤرشف</item>
+    </plurals>
+    <plurals name="thread_selected_count">
+        <item quantity="zero">%1$d محدد</item>
+        <item quantity="one">واحد محدد</item>
+        <item quantity="two">اثنان محددان</item>
+        <item quantity="few">%1$d محددة</item>
+        <item quantity="many">%1$d محددًا</item>
+        <item quantity="other">%1$d محدد</item>
+    </plurals>
+    <plurals name="thread_unarchive_snackbar_batch">
+        <item quantity="zero">أُعيد %1$d موضوع</item>
+        <item quantity="one">أُعيد موضوع واحد</item>
+        <item quantity="two">أُعيد موضوعان</item>
+        <item quantity="few">أُعيدت %1$d مواضيع</item>
+        <item quantity="many">أُعيد %1$d موضوعًا</item>
+        <item quantity="other">أُعيد %1$d موضوع</item>
+    </plurals>
+    <plurals name="settings_map_rmsp_servers_available">
+        <item quantity="zero">%1$d خادم متاح</item>
+        <item quantity="one">خادم واحد متاح</item>
+        <item quantity="two">خادمان متاحان</item>
+        <item quantity="few">%1$d خوادم متاحة</item>
+        <item quantity="many">%1$d خادمًا متاحًا</item>
+        <item quantity="other">%1$d خادم متاح</item>
+    </plurals>
+    <plurals name="settings_announce_interval">
+        <item quantity="zero">فاصل الإعلان: %1$d ساعة</item>
+        <item quantity="one">فاصل الإعلان: ساعة واحدة</item>
+        <item quantity="two">فاصل الإعلان: ساعتان</item>
+        <item quantity="few">فاصل الإعلان: %1$d ساعات</item>
+        <item quantity="many">فاصل الإعلان: %1$d ساعة</item>
+        <item quantity="other">فاصل الإعلان: %1$d ساعة</item>
+    </plurals>
+    <plurals name="announce_hops_count">
+        <item quantity="zero">%1$d قفزة</item>
+        <item quantity="one">قفزة واحدة</item>
+        <item quantity="two">قفزتان</item>
+        <item quantity="few">%1$d قفزات</item>
+        <item quantity="many">%1$d قفزة</item>
+        <item quantity="other">%1$d قفزة</item>
+    </plurals>
+    <plurals name="announce_nodes_in_range">
+        <item quantity="zero">%1$d عقدة في المدى (مسارات نشطة)</item>
+        <item quantity="one">عقدة واحدة في المدى (مسارات نشطة)</item>
+        <item quantity="two">عقدتان في المدى (مسارات نشطة)</item>
+        <item quantity="few">%1$d عقد في المدى (مسارات نشطة)</item>
+        <item quantity="many">%1$d عقدة في المدى (مسارات نشطة)</item>
+        <item quantity="other">%1$d عقدة في المدى (مسارات نشطة)</item>
+    </plurals>
+    <plurals name="announce_sighting_subtitle">
+        <item quantity="zero">%1$s — %2$d قفزة</item>
+        <item quantity="one">%1$s — قفزة واحدة</item>
+        <item quantity="two">%1$s — قفزتان</item>
+        <item quantity="few">%1$s — %2$d قفزات</item>
+        <item quantity="many">%1$s — %2$d قفزة</item>
+        <item quantity="other">%1$s — %2$d قفزة</item>
+    </plurals>
+    <plurals name="ble_status_bytes">
+        <item quantity="zero">%1$d بايت</item>
+        <item quantity="one">بايت واحد</item>
+        <item quantity="two">بايتان</item>
+        <item quantity="few">%1$d بايتات</item>
+        <item quantity="many">%1$d بايتًا</item>
+        <item quantity="other">%1$d بايت</item>
+    </plurals>
+    <plurals name="identity_time_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="identity_time_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="identity_time_minutes_ago">
+        <item quantity="zero">قبل %1$d دقيقة</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %1$d دقائق</item>
+        <item quantity="many">قبل %1$d دقيقة</item>
+        <item quantity="other">قبل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="migration_count_announces">
+        <item quantity="zero">%1$d إعلان</item>
+        <item quantity="one">إعلان واحد</item>
+        <item quantity="two">إعلانان</item>
+        <item quantity="few">%1$d إعلانات</item>
+        <item quantity="many">%1$d إعلانًا</item>
+        <item quantity="other">%1$d إعلان</item>
+    </plurals>
+    <plurals name="migration_count_contacts">
+        <item quantity="zero">%1$d جهة اتصال</item>
+        <item quantity="one">جهة اتصال واحدة</item>
+        <item quantity="two">جهتا اتصال</item>
+        <item quantity="few">%1$d جهات اتصال</item>
+        <item quantity="many">%1$d جهة اتصال</item>
+        <item quantity="other">%1$d جهة اتصال</item>
+    </plurals>
+    <plurals name="migration_count_conversations">
+        <item quantity="zero">%1$d محادثة</item>
+        <item quantity="one">محادثة واحدة</item>
+        <item quantity="two">محادثتان</item>
+        <item quantity="few">%1$d محادثات</item>
+        <item quantity="many">%1$d محادثة</item>
+        <item quantity="other">%1$d محادثة</item>
+    </plurals>
+    <plurals name="migration_count_custom_themes">
+        <item quantity="zero">%1$d ثيم مخصص</item>
+        <item quantity="one">ثيم مخصص واحد</item>
+        <item quantity="two">ثيمان مخصصان</item>
+        <item quantity="few">%1$d ثيمات مخصصة</item>
+        <item quantity="many">%1$d ثيمًا مخصصًا</item>
+        <item quantity="other">%1$d ثيم مخصص</item>
+    </plurals>
+    <plurals name="migration_count_identities">
+        <item quantity="zero">%1$d هوية</item>
+        <item quantity="one">هوية واحدة</item>
+        <item quantity="two">هويتان</item>
+        <item quantity="few">%1$d هويات</item>
+        <item quantity="many">%1$d هوية</item>
+        <item quantity="other">%1$d هوية</item>
+    </plurals>
+    <plurals name="migration_count_interfaces">
+        <item quantity="zero">%1$d واجهة</item>
+        <item quantity="one">واجهة واحدة</item>
+        <item quantity="two">واجهتان</item>
+        <item quantity="few">%1$d واجهات</item>
+        <item quantity="many">%1$d واجهة</item>
+        <item quantity="other">%1$d واجهة</item>
+    </plurals>
+    <plurals name="migration_count_messages">
+        <item quantity="zero">%1$d رسالة</item>
+        <item quantity="one">رسالة واحدة</item>
+        <item quantity="two">رسالتان</item>
+        <item quantity="few">%1$d رسائل</item>
+        <item quantity="many">%1$d رسالة</item>
+        <item quantity="other">%1$d رسالة</item>
+    </plurals>
+    <plurals name="icon_picker_icon_count">
+        <item quantity="zero">%d أيقونة</item>
+        <item quantity="one">أيقونة واحدة</item>
+        <item quantity="two">أيقونتان</item>
+        <item quantity="few">%d أيقونات</item>
+        <item quantity="many">%d أيقونة</item>
+        <item quantity="other">%d أيقونة</item>
+    </plurals>
+    <plurals name="icon_picker_search_hint">
+        <item quantity="zero">ابحث للوصول إلى أي من %d أيقونة</item>
+        <item quantity="one">ابحث للوصول إلى أيقونة واحدة</item>
+        <item quantity="two">ابحث للوصول إلى أي من الأيقونتين</item>
+        <item quantity="few">ابحث للوصول إلى أي من %d أيقونات</item>
+        <item quantity="many">ابحث للوصول إلى أي من %d أيقونة</item>
+        <item quantity="other">ابحث للوصول إلى أي من %d أيقونة</item>
+    </plurals>
+    <plurals name="iface_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="iface_disc_hops">
+        <item quantity="zero">%d قفزة</item>
+        <item quantity="one">قفزة واحدة</item>
+        <item quantity="two">قفزتان</item>
+        <item quantity="few">%d قفزات</item>
+        <item quantity="many">%d قفزة</item>
+        <item quantity="other">%d قفزة</item>
+    </plurals>
+    <plurals name="iface_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="thread_replies_count">
+        <item quantity="zero">%1$d رد</item>
+        <item quantity="one">رد واحد</item>
+        <item quantity="two">ردان</item>
+        <item quantity="few">%1$d ردود</item>
+        <item quantity="many">%1$d ردًا</item>
+        <item quantity="other">%1$d رد</item>
+    </plurals>
+    <plurals name="settings_delivery_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="settings_delivery_hops_away">
+        <item quantity="zero">على بعد %1$d قفزة</item>
+        <item quantity="one">على بعد قفزة واحدة</item>
+        <item quantity="two">على بعد قفزتين</item>
+        <item quantity="few">على بعد %1$d قفزات</item>
+        <item quantity="many">على بعد %1$d قفزة</item>
+        <item quantity="other">على بعد %1$d قفزة</item>
+    </plurals>
+    <plurals name="settings_delivery_hops_parens">
+        <item quantity="zero">(%1$d قفزة)</item>
+        <item quantity="one">(قفزة واحدة)</item>
+        <item quantity="two">(قفزتان)</item>
+        <item quantity="few">(%1$d قفزات)</item>
+        <item quantity="many">(%1$d قفزة)</item>
+        <item quantity="other">(%1$d قفزة)</item>
+    </plurals>
+    <plurals name="settings_delivery_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="settings_delivery_minutes_ago">
+        <item quantity="zero">قبل %1$d دقيقة</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %1$d دقائق</item>
+        <item quantity="many">قبل %1$d دقيقة</item>
+        <item quantity="other">قبل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="settings_delivery_seconds_ago">
+        <item quantity="zero">قبل %1$d ثانية</item>
+        <item quantity="one">قبل ثانية</item>
+        <item quantity="two">قبل ثانيتين</item>
+        <item quantity="few">قبل %1$d ثوانٍ</item>
+        <item quantity="many">قبل %1$d ثانية</item>
+        <item quantity="other">قبل %1$d ثانية</item>
+    </plurals>
+    <plurals name="settings_location_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="settings_location_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="settings_location_minutes_ago">
+        <item quantity="zero">قبل %1$d دقيقة</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %1$d دقائق</item>
+        <item quantity="many">قبل %1$d دقيقة</item>
+        <item quantity="other">قبل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="settings_location_seconds_ago">
+        <item quantity="zero">قبل %1$d ثانية</item>
+        <item quantity="one">قبل ثانية</item>
+        <item quantity="two">قبل ثانيتين</item>
+        <item quantity="few">قبل %1$d ثوانٍ</item>
+        <item quantity="many">قبل %1$d ثانية</item>
+        <item quantity="other">قبل %1$d ثانية</item>
+    </plurals>
+    <plurals name="iface_apps_connected">
+        <item quantity="zero">لا تطبيقات متصلة</item>
+        <item quantity="one">تطبيق واحد متصل</item>
+        <item quantity="two">تطبيقان متصلان</item>
+        <item quantity="few">%d تطبيقات متصلة</item>
+        <item quantity="many">%d تطبيقًا متصلًا</item>
+        <item quantity="other">%d تطبيق متصل</item>
+    </plurals>
+    <plurals name="iface_peer_count">
+        <item quantity="zero">%d طرف</item>
+        <item quantity="one">طرف واحد</item>
+        <item quantity="two">طرفان</item>
+        <item quantity="few">%d أطراف</item>
+        <item quantity="many">%d طرفًا</item>
+        <item quantity="other">%d طرف</item>
+    </plurals>
+    <plurals name="map_time_hours_ago">
+        <item quantity="zero">قبل %1$d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$d ساعات</item>
+        <item quantity="many">قبل %1$d ساعة</item>
+        <item quantity="other">قبل %1$d ساعة</item>
+    </plurals>
+    <plurals name="map_time_days_ago">
+        <item quantity="zero">قبل %1$d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$d أيام</item>
+        <item quantity="many">قبل %1$d يومًا</item>
+        <item quantity="other">قبل %1$d يوم</item>
+    </plurals>
+    <plurals name="offline_map_download_tiles">
+        <item quantity="zero">%1$d بلاطة</item>
+        <item quantity="one">بلاطة واحدة</item>
+        <item quantity="two">بلاطتان</item>
+        <item quantity="few">%1$d بلاطات</item>
+        <item quantity="many">%1$d بلاطة</item>
+        <item quantity="other">%1$d بلاطة</item>
+    </plurals>
+    <string name="about_translation_credit"></string>
 </resources>
